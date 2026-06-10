@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/pieces">
+        <file alias="black-bishop.svg">black-bishop.svg</file>
+        <file alias="black-king.svg">black-king.svg</file>
+        <file alias="black-knight.svg">black-knight.svg</file>
+        <file alias="black-pawn.svg">black-pawn.svg</file>
+        <file alias="black-queen.svg">black-queen.svg</file>
+        <file alias="black-rook.svg">black-rook.svg</file>
+        <file alias="white-bishop.svg">white-bishop.svg</file>
+        <file alias="white-king.svg">white-king.svg</file>
+        <file alias="white-knight.svg">white-knight.svg</file>
+        <file alias="white-pawn.svg">white-pawn.svg</file>
+        <file alias="white-queen.svg">white-queen.svg</file>
+        <file alias="white-rook.svg">white-rook.svg</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,16 @@
+# IDE
+.idea/
+.vscode/
+
+# CMake and compiler output
+build*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.exe
+
+# Platform files
+desktop.ini
+.DS_Store
